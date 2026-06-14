@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build STATIO",
+			"type": "shell",
+			"command": "xcodebuild -project STATIO.xcodeproj -scheme STATIO -destination 'platform=iOS Simulator,name=iPhone 17 Pro' -quiet build 2>&1 | tail -20",
+			"isBackground": false
+		}
+	]
+}
