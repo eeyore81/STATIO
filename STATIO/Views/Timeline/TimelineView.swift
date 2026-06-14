@@ -95,7 +95,7 @@ struct TimelineView: View {
         let columns = Array(repeating: GridItem(.flexible()), count: 7)
         
         return LazyVGrid(columns: columns, spacing: 4) {
-            ForEach(days, id: \.self) { date in
+            ForEach(Array(days.enumerated()), id: \.offset) { _, date in
                 if let date = date {
                     dayCell(date)
                 } else {
